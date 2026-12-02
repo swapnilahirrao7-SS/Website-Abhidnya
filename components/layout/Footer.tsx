@@ -8,6 +8,7 @@ import {
   MapPin,
 } from "lucide-react";
 import { navigateToInquiry, type InquiryType } from "@/lib/inquiryNavigation";
+import DunsRegisteredSeal from "@/components/DunsRegisteredSeal";
 
 const footerLinks = {
   company: [
@@ -168,9 +169,10 @@ export default function Footer() {
 
         {/* Bottom bar */}
         <div className="mt-12 pt-8 border-t border-white/10">
-          <div className="flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-white/40">
-            <p>© {new Date().getFullYear()} Abhidnya Agro Industries Pvt. Ltd. All rights reserved.</p>
-            <div className="flex items-center gap-6">
+          <div className="flex flex-col items-center justify-between gap-6 text-xs text-white/40 lg:flex-row">
+            <p className="text-center lg:text-left">© {new Date().getFullYear()} Abhidnya Agro Industries Pvt. Ltd. All rights reserved.</p>
+            <DunsRegisteredSeal />
+            <div className="flex flex-wrap items-center justify-center gap-x-6 gap-y-2">
               <Link href="/privacy-policy" className="hover:text-white/70 transition-colors">Privacy Policy</Link>
               <Link href="/data-deletion" className="hover:text-white/70 transition-colors">Delete account</Link>
               <Link href="/terms" className="hover:text-white/70 transition-colors">Terms of Use</Link>
