@@ -68,7 +68,7 @@ export default function PrivacyPolicyPage() {
             mobile app and on this website.
           </p>
           <p className="mt-6 inline-flex rounded-full bg-white/10 px-4 py-2 text-sm text-white/80">
-            Effective date: <span className="ml-1 font-semibold text-white">7 November 2026</span>
+            Effective date: <span className="ml-1 font-semibold text-white">17 December 2026</span>
           </p>
         </div>
       </header>
@@ -139,11 +139,13 @@ export default function PrivacyPolicyPage() {
 
           <Section id="what-this-covers" number="2" title="What this policy covers">
             <p>
-              It covers the Abhidnya Agro Android (and iOS, when offered) app used to browse grains,
-              pulses, masale, and other grocery products, place home-delivery or store-pickup orders,
-              and receive order updates. It also covers our informational website, which lists our
-              products but does not process orders. You can browse the app as a guest. Signing in with
-              your phone links orders, wishlist, and checkout to your account.
+              It covers the Abhidnya Agro app on Android and iOS. Shoppers use it to browse grains,
+              pulses, masale, and other groceries, place home-delivery or store-pickup orders, and
+              receive order updates. Approved dealers use the same app to fulfil deliveries, share a
+              live trip on an active order, and report damaged goods on a purchase order. It also
+              covers our informational website, which lists our products but does not process orders.
+              You can browse the app as a guest. Signing in with your phone links orders, wishlist,
+              and checkout to your account.
             </p>
           </Section>
 
@@ -167,12 +169,53 @@ export default function PrivacyPolicyPage() {
             </div>
             <div>
               <h3 className="mb-2 font-display text-lg font-bold text-gray-900">Location</h3>
+              <p>
+                We use approximate or precise location only to deliver groceries. We do not use it for
+                advertising, and we do not sell it.
+              </p>
+              <p className="mt-2 font-semibold text-gray-800">Shoppers, while the app is open, and only if you allow it</p>
+              <ul className="mt-1 list-disc space-y-1 pl-5">
+                <li>To detect your delivery area on Home.</li>
+                <li>To check whether store pickup is available near a shop at checkout.</li>
+                <li>
+                  The checkout coordinate may be saved on that order so we can fulfil it. You can refuse
+                  location and still place a home-delivery order where your PIN code is serviceable.
+                </li>
+              </ul>
+              <p className="mt-3 font-semibold text-gray-800">Dealers, only during an active out-for-delivery trip, and only if you allow it</p>
+              <ul className="mt-1 list-disc space-y-1 pl-5">
+                <li>
+                  To share that trip’s position with the customer on that order, until the order is
+                  delivered, cancelled, or the trip is released.
+                </li>
+                <li>
+                  On Android this runs as a foreground service with a visible notification. The Android
+                  app does not request background location, and it does not keep tracking after the trip
+                  ends.
+                </li>
+                <li>
+                  On iPhone, during that same active trip, location may keep updating while the app is
+                  in the background so the customer can follow the delivery. The system location
+                  indicator stays on. Sharing stops when the trip ends.
+                </li>
+                <li>We do not track a dealer who is not on a delivery trip.</li>
+              </ul>
+              <p className="mt-2">
+                Shop and dealer map pins are entered by our staff. They are not a continuous GPS trail
+                from your phone.
+              </p>
+            </div>
+            <div>
+              <h3 className="mb-2 font-display text-lg font-bold text-gray-900">Photos</h3>
               <ul className="list-disc space-y-1 pl-5">
                 <li>
-                  Approximate or precise device location, only if you allow it, to check whether store
-                  pickup is available near our Nashik or Satana shops.
+                  A dealer may take one camera photo, or choose one photo, of damaged goods when
+                  reporting a purchase-order return.
                 </li>
-                <li>You can refuse location permission and continue with home delivery where your PIN code is serviceable.</li>
+                <li>
+                  We do not ask for broad access to your photo library. The Android app does not request
+                  photo, video, or storage permissions.
+                </li>
               </ul>
             </div>
             <div>
@@ -197,8 +240,10 @@ export default function PrivacyPolicyPage() {
             <ul className="list-disc space-y-1 pl-5">
               <li>Create and secure your account and verify your phone.</li>
               <li>Show products, prices, and serviceable PIN codes.</li>
-              <li>Take orders, offer store pickup when you are near a shop, and deliver or ready items for pickup.</li>
-              <li>Send order updates via in-app notifications and push alerts, and (when enabled in future updates) via SMS and WhatsApp.</li>
+              <li>Take orders, check store pickup when you are near a shop, and deliver or ready items for pickup.</li>
+              <li>Show a shopper their delivery area, and show the customer on an active order where that delivery is.</li>
+              <li>Let a dealer attach a photo of damaged goods on a purchase-order return.</li>
+              <li>Send order updates in the app, by push notification when you allow it, and by SMS and WhatsApp where those messages are turned on for the order.</li>
               <li>Process payments and issue invoices.</li>
               <li>Handle support, cancellations, and refunds where applicable.</li>
               <li>Keep the service reliable and prevent misuse (for example, OTP request limits).</li>
@@ -227,7 +272,8 @@ export default function PrivacyPolicyPage() {
               <li><strong className="text-gray-800">Account and order records:</strong> For as long as your account is active and for a reasonable period afterward for invoices, tax, and dispute handling.</li>
               <li><strong className="text-gray-800">OTP codes:</strong> Only for the short verification window.</li>
               <li><strong className="text-gray-800">Push tokens:</strong> Until you sign out, uninstall, or we replace the token.</li>
-              <li><strong className="text-gray-800">Location:</strong> Used at the time of the pickup check; we do not build an ongoing location history for advertising.</li>
+              <li><strong className="text-gray-800">Checkout location:</strong> Kept with that order, for the same period as the order and its invoice.</li>
+              <li><strong className="text-gray-800">Live trip positions:</strong> Deleted when the order is delivered, cancelled, or the trip is released. Any points still left are deleted within 30 days. We do not keep a location history for advertising.</li>
             </ul>
           </Section>
 
@@ -243,7 +289,7 @@ export default function PrivacyPolicyPage() {
             <p>You have control over your personal data. You can:</p>
             <ul className="list-disc space-y-1 pl-5">
               <li>Browse without signing in.</li>
-              <li><strong className="text-gray-800">Manage permissions:</strong> Deny location or notification permission in your phone settings.</li>
+              <li><strong className="text-gray-800">Manage permissions:</strong> Deny location, camera, photos, or notifications in your phone settings. Refusing location does not block home delivery in a serviceable PIN code. A dealer who denies location cannot share a live trip.</li>
               <li><strong className="text-gray-800">Update details:</strong> Ask us to correct your name or delivery details.</li>
               <li><strong className="text-gray-800">Withdraw consent:</strong> You may withdraw your consent for data processing at any time by deleting your account and stopping use of the app.</li>
             </ul>
