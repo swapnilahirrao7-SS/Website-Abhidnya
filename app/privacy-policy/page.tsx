@@ -8,7 +8,7 @@ export const dynamic = "force-static";
 export const metadata: Metadata = {
   title: "Privacy Policy | Abhidnya Agro Industries",
   description:
-    "How Abhidnya Agro Industries collects and uses personal information in the Abhidnya Agro mobile app and on abhidnyaagro.in.",
+    "How Abhidnya Agro Industries collects and uses personal information in the Abhidnya Agro and Abhidnya Agro Rider mobile apps and on abhidnyaagro.in.",
   alternates: { canonical: "https://abhidnyaagro.in/privacy-policy" },
 };
 
@@ -64,11 +64,11 @@ export default function PrivacyPolicyPage() {
             Privacy Policy
           </h1>
           <p className="mt-4 max-w-2xl text-base leading-relaxed text-white/70 sm:text-lg">
-            Abhidnya Agro Industries explains how personal information is collected and used in the
-            mobile app and on this website.
+            Abhidnya Agro Industries explains how personal information is collected and used in our
+            mobile apps and on this website.
           </p>
           <p className="mt-6 inline-flex rounded-full bg-white/10 px-4 py-2 text-sm text-white/80">
-            Effective date: <span className="ml-1 font-semibold text-white">17 December 2026</span>
+            Effective date: <span className="ml-1 font-semibold text-white">31 December 2026</span>
           </p>
         </div>
       </header>
@@ -97,7 +97,8 @@ export default function PrivacyPolicyPage() {
           <p className="rounded-3xl border border-accent/20 bg-accent/10 px-6 py-5 text-[15px] leading-relaxed text-gray-700">
             This policy explains how Abhidnya Agro Industries (“we”, “us”, “Abhidnya Agro”) collects
             and uses personal information when you use the Abhidnya Agro mobile app (for e-commerce
-            and ordering) and our informational website at{" "}
+            and ordering), the Abhidnya Agro Rider app (for delivery riders), and our informational
+            website at{" "}
             <a className="font-semibold text-primary underline decoration-accent/40 underline-offset-2" href="https://abhidnyaagro.in/">
               https://abhidnyaagro.in/
             </a>{" "}
@@ -147,6 +148,11 @@ export default function PrivacyPolicyPage() {
               You can browse the app as a guest. Signing in with your phone links orders, wishlist,
               and checkout to your account.
             </p>
+            <p>
+              It also covers the Abhidnya Agro Rider app, which is only for delivery riders who work
+              with an approved dealer. The dealer or Abhidnya Agro sets up the rider’s account. Riders
+              cannot sign up on their own.
+            </p>
           </Section>
 
           <Section id="information-we-collect" number="3" title="Information we collect">
@@ -155,6 +161,8 @@ export default function PrivacyPolicyPage() {
               <ul className="list-disc space-y-1 pl-5">
                 <li>Mobile number, used to send a one-time password (OTP) and to identify your account.</li>
                 <li>Name, if you provide it.</li>
+                <li>For riders: name, mobile number, vehicle type, the dealer you work with, your shifts, the deliveries you handle, and the cash you collect and hand over.</li>
+                <li>For riders, where these are used: payout account details and insurance cover details.</li>
               </ul>
             </div>
             <div>
@@ -170,8 +178,8 @@ export default function PrivacyPolicyPage() {
             <div>
               <h3 className="mb-2 font-display text-lg font-bold text-gray-900">Location</h3>
               <p>
-                We use approximate or precise location only to deliver groceries. We do not use it for
-                advertising, and we do not sell it.
+                We use approximate or precise location only to deliver groceries and manage those
+                deliveries. We do not use it for advertising, and we do not sell it.
               </p>
               <p className="mt-2 font-semibold text-gray-800">Shoppers, while the app is open, and only if you allow it</p>
               <ul className="mt-1 list-disc space-y-1 pl-5">
@@ -182,16 +190,17 @@ export default function PrivacyPolicyPage() {
                   location and still place a home-delivery order where your PIN code is serviceable.
                 </li>
               </ul>
-              <p className="mt-3 font-semibold text-gray-800">Dealers, only during an active out-for-delivery trip, and only if you allow it</p>
+              <p className="mt-3 font-semibold text-gray-800">Dealers in the Abhidnya Agro app, only during an active out-for-delivery trip, and only if you allow it</p>
               <ul className="mt-1 list-disc space-y-1 pl-5">
                 <li>
                   To share that trip’s position with the customer on that order, until the order is
                   delivered, cancelled, or the trip is released.
                 </li>
                 <li>
-                  On Android this runs as a foreground service with a visible notification. The Android
-                  app does not request background location, and it does not keep tracking after the trip
-                  ends.
+                  On Android this runs as a foreground service with a visible notification. The Abhidnya
+                  Agro app for Android does not request background location, and it does not keep
+                  tracking after the trip ends. The separate Rider app works differently, as described
+                  below.
                 </li>
                 <li>
                   On iPhone, during that same active trip, location may keep updating while the app is
@@ -199,6 +208,31 @@ export default function PrivacyPolicyPage() {
                   indicator stays on. Sharing stops when the trip ends.
                 </li>
                 <li>We do not track a dealer who is not on a delivery trip.</li>
+              </ul>
+              <p id="rider-location" className="mt-3 scroll-mt-28 font-semibold text-gray-800">
+                Riders in the Abhidnya Agro Rider app, only while Online on a shift, and only if you allow it
+              </p>
+              <ul className="mt-1 list-disc space-y-1 pl-5">
+                <li>
+                  The Rider app collects precise location in the background while the rider is Online.
+                  This continues when the app is closed or not in use, and when the screen is locked.
+                </li>
+                <li>
+                  We use it to show the delivery on a live map, to estimate arrival, and to manage
+                  deliveries.
+                </li>
+                <li>
+                  The rider’s dealer and authorised Abhidnya Agro staff can see it. The customer can see
+                  the rider’s position for the order being delivered to them.
+                </li>
+                <li>
+                  The app explains this and asks for the rider’s agreement before the phone asks for
+                  location permission. On Android, a notification stays visible while tracking is on.
+                </li>
+                <li>
+                  Collection stops when the rider goes Offline, ends the shift, or signs out. A rider who
+                  refuses location can still open the app, but cannot go Online.
+                </li>
               </ul>
               <p className="mt-2">
                 Shop and dealer map pins are entered by our staff. They are not a continuous GPS trail
@@ -212,8 +246,9 @@ export default function PrivacyPolicyPage() {
                   A dealer may take one camera photo, or choose one photo, of damaged goods when
                   reporting a purchase-order return.
                 </li>
+                <li>A rider may take a camera photo as proof when a delivery fails.</li>
                 <li>
-                  We do not ask for broad access to your photo library. The Android app does not request
+                  We do not ask for broad access to your photo library. The Android apps do not request
                   photo, video, or storage permissions.
                 </li>
               </ul>
@@ -228,7 +263,7 @@ export default function PrivacyPolicyPage() {
             <div>
               <h3 className="mb-2 font-display text-lg font-bold text-gray-900">Device and notifications</h3>
               <ul className="list-disc space-y-1 pl-5">
-                <li>A push-notification token and platform (Android or iOS), if you allow notifications, so we can send order-status alerts.</li>
+                <li>A push-notification token and platform (Android or iOS), if you allow notifications, so we can send order-status alerts, or new delivery offers to riders.</li>
                 <li>Basic technical data needed to run the app and API, such as app version, request logs, and anonymous crash diagnostics to improve app stability.</li>
               </ul>
             </div>
@@ -243,6 +278,7 @@ export default function PrivacyPolicyPage() {
               <li>Take orders, check store pickup when you are near a shop, and deliver or ready items for pickup.</li>
               <li>Show a shopper their delivery area, and show the customer on an active order where that delivery is.</li>
               <li>Let a dealer attach a photo of damaged goods on a purchase-order return.</li>
+              <li>Offer deliveries to riders, show the rider’s live position while they are Online, and record deliveries and cash collected.</li>
               <li>Send order updates in the app, by push notification when you allow it, and by SMS and WhatsApp where those messages are turned on for the order.</li>
               <li>Process payments and issue invoices.</li>
               <li>Handle support, cancellations, and refunds where applicable.</li>
@@ -258,7 +294,9 @@ export default function PrivacyPolicyPage() {
               <li><strong className="text-gray-800">Razorpay:</strong> Processes prepaid UPI/card payments.</li>
               <li><strong className="text-gray-800">Firebase (Google):</strong> Delivers push notifications and may process anonymous crash logs.</li>
               <li><strong className="text-gray-800">MSG91:</strong> Processes OTP SMS and WhatsApp order updates (where this feature is active).</li>
-              <li><strong className="text-gray-800">Delivery and shop staff:</strong> Fulfil the order (name, phone, address, and items).</li>
+              <li><strong className="text-gray-800">Delivery and shop staff:</strong> Fulfil the order (name, phone, address, and items). This includes the dealer’s delivery rider, who sees the customer’s contact details only after accepting the delivery.</li>
+              <li><strong className="text-gray-800">The rider’s dealer:</strong> Sees the rider’s name, phone, deliveries, cash collected, and location while the rider is Online.</li>
+              <li><strong className="text-gray-800">The customer on an active order:</strong> Sees the name and live position of the rider or dealer bringing that order.</li>
             </ul>
             <p>
               These providers act on our instructions or as independent payment/telecom providers under
@@ -273,7 +311,8 @@ export default function PrivacyPolicyPage() {
               <li><strong className="text-gray-800">OTP codes:</strong> Only for the short verification window.</li>
               <li><strong className="text-gray-800">Push tokens:</strong> Until you sign out, uninstall, or we replace the token.</li>
               <li><strong className="text-gray-800">Checkout location:</strong> Kept with that order, for the same period as the order and its invoice.</li>
-              <li><strong className="text-gray-800">Live trip positions:</strong> Deleted when the order is delivered, cancelled, or the trip is released. Any points still left are deleted within 30 days. We do not keep a location history for advertising.</li>
+              <li><strong className="text-gray-800">Live trip positions of dealers:</strong> Deleted when the order is delivered, cancelled, or the trip is released. Any points still left are deleted within 30 days. We do not keep a location history for advertising.</li>
+              <li><strong className="text-gray-800">Rider positions:</strong> We keep only the most recent points for each rider, up to 500. Older points are removed as new ones arrive. A rider can ask us to delete them.</li>
             </ul>
           </Section>
 
@@ -289,7 +328,7 @@ export default function PrivacyPolicyPage() {
             <p>You have control over your personal data. You can:</p>
             <ul className="list-disc space-y-1 pl-5">
               <li>Browse without signing in.</li>
-              <li><strong className="text-gray-800">Manage permissions:</strong> Deny location, camera, photos, or notifications in your phone settings. Refusing location does not block home delivery in a serviceable PIN code. A dealer who denies location cannot share a live trip.</li>
+              <li><strong className="text-gray-800">Manage permissions:</strong> Deny location, camera, photos, or notifications in your phone settings. Refusing location does not block home delivery in a serviceable PIN code. A dealer who denies location cannot share a live trip. A rider who denies location cannot go Online.</li>
               <li><strong className="text-gray-800">Update details:</strong> Ask us to correct your name or delivery details.</li>
               <li><strong className="text-gray-800">Withdraw consent:</strong> You may withdraw your consent for data processing at any time by deleting your account and stopping use of the app.</li>
             </ul>
@@ -297,6 +336,7 @@ export default function PrivacyPolicyPage() {
               <h3 className="mb-2 font-display text-lg font-bold text-gray-900">Request data or account deletion</h3>
               <ul className="list-disc space-y-2 pl-5">
                 <li><strong className="text-gray-800">In-app:</strong> Request account deletion from the Profile/Settings menu within the Abhidnya Agro app.</li>
+                <li><strong className="text-gray-800">Riders:</strong> Use the web page or the contact details below. The Rider app has no in-app deletion request.</li>
                 <li>
                   <strong className="text-gray-800">On the web:</strong> Request account and data deletion without reinstalling the app at{" "}
                   <Link href="/data-deletion" className="font-semibold text-primary underline decoration-accent/40 underline-offset-2">
